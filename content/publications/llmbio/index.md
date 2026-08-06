@@ -6,7 +6,7 @@ authors:
 - Dipanwita Mallick
 - Uddip Acharjee Shuvo
 - Shovito Barua Soumma
-- **Fazle Rafsani**
+- Fazle Rafsani
 - Bikash Kumar Paul
 - Nazifa Ahmed Moumi
 - Shafayat Ahmed

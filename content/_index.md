@@ -35,6 +35,9 @@ sections:
       title: 📰 Recent News
       subtitle: ''
       text: |-
+        - **Jun 2026:** Presented my abstract for Headache Detection  at **AHS 2026 Annual Meetings*
+        - **Mar 2026:** *LLMAgent4Bio* got accepted in **Breifings in Bioinformatics** [impact factor 7.7]
+        - **Feb 2026:** *AUCp* got accepted in **IEEE Transactions of Medical Imaging** [impact factor 12.4]
         - **Oct 2025:** *DinoAtten3D* presented at **ICCV 2025** ADFM Workshop in Hawaii.
         - **Sep 2025:** Paper got accepted in **Nature Scietific Reports**
         - **Aug 2025:** *AUCp* paper submitted to **IEEE TMI** — introducing pseudo-AUC for unsupervised validation.
@@ -64,7 +67,7 @@ sections:
 
         His contributions include developing DinoAtten3D, a slice-level attention aggregation framework that enhances 3D brain MRI anomaly classification, and AnoFPDM, a diffusion-based anomaly detection method that removes the need for pixel-level supervision. Through NIH- and DoD-funded projects, he applies foundation models like BioMedCLIP and MedSAM to tasks such as headache subtype prediction and thyroid nodule segmentation, emphasizing model interpretability through Grad-CAM-based biomarker visualization.
 
-        Rafsani’s research bridges cutting-edge vision transformers, contrastive learning, and diffusion models to create scalable, data-efficient solutions for neurological disorder diagnosis.   His work has appeared in top venues including ICCV, WACV, and Nature Scientific Reports, reflecting both scientific innovation and translational impact toward clinically explainable AI systems in medical imaging.
+        Rafsani’s research bridges cutting-edge vision transformers, contrastive learning, and diffusion models to create scalable, data-efficient solutions for neurological disorder diagnosis.   His work has appeared in top venues including ICCV, IEEE TMI, and Nature Scientific Reports, reflecting both scientific innovation and translational impact toward clinically explainable AI systems in medical imaging.
 
     design:
       columns: '1'

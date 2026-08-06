@@ -13,7 +13,7 @@ address:
   country: United States
 
 summary: Presented my research work on APTH headache classification using DinoAtten3D framework
-abstract: 'In this study, We Developed and evaluated a foundation-model-based deep learning framework for classifying acute post-traumatic headache from structural brain MRI. The work showed that training with more disease-specific examples and preserving complete brain information improved the model's ability to distinguish patients from healthy individuals. These findings highlight the importance of high-quality labeled medical data and comprehensive brain representations for building more reliable AI tools for neurological diagnosis. 
+abstract: "In this study, we developed and evaluated a foundation-model-based deep learning framework for classifying acute post-traumatic headache from structural brain MRI. The work showed that training with more disease-specific examples and preserving complete brain information improved the model's ability to distinguish patients from healthy individuals. These findings highlight the importance of high-quality labeled medical data and comprehensive brain representations for building more reliable AI tools for neurological diagnosis."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -59,4 +59,3 @@ slides: ""
 projects:
   - example
 ---
-

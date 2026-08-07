@@ -57,7 +57,7 @@ education:
     institution: Arizona State University
     icon: ""
     date_start: 2023-08-21
-    date_end: 2027-12-01 (expected)
+    date_end: 2027-12-01
     summary: |
       GPA: 4.0/4.0
 
